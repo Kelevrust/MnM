@@ -1,0 +1,35 @@
+{
+  "builds": [
+    {
+      "channel": "test",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-214-3a77841.apk",
+      "version": "0.1.214",
+      "code": 214,
+      "sha": "3a77841",
+      "title": "feat(phone): public builds, part 1: release exports signed by the key every build has, LICENSES.txt, and Test's and Main's builds on MnM (#217)",
+      "date": "2026-12-03T19:02:38Z",
+      "sizeMb": 99,
+      "bytes": 103927764,
+      "sha256": "5c947d8552e3540fdff6c448535f0c73a53fa9e85bcd06d64872141fe9f9a0e9",
+      "package": "com.kelevrust.hephaestus.test",
+      "windows": {
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-214-3a77841-windows.zip",
+        "sizeMb": 74,
+        "bytes": 77124936,
+        "sha256": "6b13b6609f69308d40c5434cad3d9afaf825a09b47ff5dace48c754dcbe96304",
+        "updater": 1
+      },
+      "mac": {
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-214-3a77841-mac.zip",
+        "sizeMb": 123,
+        "bytes": 129283781,
+        "sha256": "82c7b4810e125e75e09f17a45923fa8a12218cb227837ca01b342aab37694f5c"
+      },
+      "licenses": {
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
+        "bytes": 318356,
+        "sha256": "07bdddbd63c7dda914ba9cb40e8db25a4d855da97609b54c345f4be5e88d9f1d"
+      }
+    }
+  ]
+}
