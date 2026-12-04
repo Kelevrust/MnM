@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-216-c6e1307.apk",
-      "version": "0.1.216",
-      "code": 216,
-      "sha": "c6e1307",
-      "title": "feat(game): a played card flies to its target, hits shake and drain, a kill holds, and SETTINGS has EFFECTS and VIBRATE (#222)",
-      "date": "2026-12-04T07:51:38Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-220-d06a8ff.apk",
+      "version": "0.1.220",
+      "code": 220,
+      "sha": "d06a8ff",
+      "title": "feat(game): TRAIN at a rest, a trained card's + and its changes in green, UPGRADED in the library and TRAINED in the sandbox (#226)",
+      "date": "2026-12-04T19:26:34Z",
       "sizeMb": 99,
-      "bytes": 104161839,
-      "sha256": "b88a27d722080e870a9b1dd11c1720e28527b67764f3ef3d0ab638942bfd4c6d",
+      "bytes": 104174204,
+      "sha256": "a639cdd9d6fbc94dec573afad0b1055bae19deecd30106e5d5826691f4e3bd3c",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-216-c6e1307-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-220-d06a8ff-windows.zip",
         "sizeMb": 74,
-        "bytes": 77294421,
-        "sha256": "1411cd680af8632c61f9329cc4ddbfc56a98918eaa2bf4891651a0cb023594fe",
+        "bytes": 77309452,
+        "sha256": "a873a8c9d0d658443d057657a17d327886b358742f5c79c5ecf2f9bc6d4728de",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-216-c6e1307-mac.zip",
-        "sizeMb": 123,
-        "bytes": 129487157,
-        "sha256": "b0b4ee14e7a2297729f44f6ecc78519c715c9384f668ee5091c24fcac1746405"
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-220-d06a8ff-mac.zip",
+        "sizeMb": 124,
+        "bytes": 129513929,
+        "sha256": "483297df9daa84aad71f785de4f0422515cf02ded6ac9c95974bc014c8fc7049"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
