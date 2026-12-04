@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-220-d06a8ff.apk",
-      "version": "0.1.220",
-      "code": 220,
-      "sha": "d06a8ff",
-      "title": "feat(game): TRAIN at a rest, a trained card's + and its changes in green, UPGRADED in the library and TRAINED in the sandbox (#226)",
-      "date": "2026-12-04T19:26:34Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-229-4312cf0.apk",
+      "version": "0.1.229",
+      "code": 229,
+      "sha": "4312cf0",
+      "title": "feat(core): two events that upgrade, the drill yard's Strikes and Defends and the calibration rig's two at random, a wave of events of their own (#229)",
+      "date": "2026-12-04T19:44:47Z",
       "sizeMb": 99,
-      "bytes": 104174204,
-      "sha256": "a639cdd9d6fbc94dec573afad0b1055bae19deecd30106e5d5826691f4e3bd3c",
+      "bytes": 104178300,
+      "sha256": "142311910e7eaee7f35bc55004d025dacced9716c65f3e46cf9e53427e985fbc",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-220-d06a8ff-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-229-4312cf0-windows.zip",
         "sizeMb": 74,
-        "bytes": 77309452,
-        "sha256": "a873a8c9d0d658443d057657a17d327886b358742f5c79c5ecf2f9bc6d4728de",
+        "bytes": 77314371,
+        "sha256": "840ccaa41c7a2697a7c80b12d93683230bee090062c8803b3a7f54138050ff67",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-220-d06a8ff-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-229-4312cf0-mac.zip",
         "sizeMb": 124,
-        "bytes": 129513929,
-        "sha256": "483297df9daa84aad71f785de4f0422515cf02ded6ac9c95974bc014c8fc7049"
+        "bytes": 129523810,
+        "sha256": "39eb1c9793cf0083c75db8c2f1fcdf5057de759ed6eb8f59897cc24a10b7f7e7"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
