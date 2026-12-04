@@ -1,6 +1,37 @@
 {
   "builds": [
     {
+      "channel": "main",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.45/hephaestus-main-45-f247eb5.apk",
+      "version": "0.1.45",
+      "code": 45,
+      "sha": "f247eb5",
+      "title": "release: the second playtest build: runs on a map, augments, events, shops and gadgets, upright on a phone, and a fight with sound and motion (#227)",
+      "date": "2026-12-04T18:22:40Z",
+      "sizeMb": 99,
+      "bytes": 104161839,
+      "sha256": "e102085bf38935a3ab782d29359f04e230c98211647820efe1921f092a8ed8d7",
+      "package": "com.kelevrust.hephaestus",
+      "windows": {
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.45/hephaestus-main-45-f247eb5-windows.zip",
+        "sizeMb": 74,
+        "bytes": 77295252,
+        "sha256": "dd3fa8e765383a2f86a0fe3ddc737c9e0ca7eaaa35b3d0d0004dcc5b3c8cf688",
+        "updater": 1
+      },
+      "mac": {
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.45/hephaestus-main-45-f247eb5-mac.zip",
+        "sizeMb": 123,
+        "bytes": 129488296,
+        "sha256": "f5628ae039803f1738bc37fb7feab744ebd387bc48a74a01de28be4292b888e3"
+      },
+      "licenses": {
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.45/LICENSES.txt",
+        "bytes": 320861,
+        "sha256": "949c601890e6d2c660a5be841b1a75d840a2fb29b09a12c35f1b707514b3c8df"
+      }
+    },
+    {
       "channel": "test",
       "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-216-c6e1307.apk",
       "version": "0.1.216",
