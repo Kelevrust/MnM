@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-234-09b8706.apk",
-      "version": "0.1.234",
-      "code": 234,
-      "sha": "09b8706",
-      "title": "chore(tests): Cliff's save of 2026-12-04 and six runs join the fixtures, and the map's stacked rests he saw, with a rule Proposed (#237)",
-      "date": "2026-12-05T04:17:05Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-237-ce18f64.apk",
+      "version": "0.1.237",
+      "code": 237,
+      "sha": "ce18f64",
+      "title": "feat(core): the map rule's draw behind data's switch: rests apart, no floor all rests, a way off every 4 floors (#241)",
+      "date": "2026-12-05T16:54:21Z",
       "sizeMb": 99,
-      "bytes": 104182396,
-      "sha256": "5da7350af13eb34b6f404359ebeb1be368db0718c56f0dc0633cbe3b3a02f7cc",
+      "bytes": 104190588,
+      "sha256": "52231ad7dca4cb7646f8ea6dfd6db07545fd8dc6446845799656a92693045e12",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-234-09b8706-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-237-ce18f64-windows.zip",
         "sizeMb": 74,
-        "bytes": 77318978,
-        "sha256": "cccbfbc54fbaf0484f6205d8168078d292e06ef69254839aa09a60ee863b8269",
+        "bytes": 77328450,
+        "sha256": "f36a44f2623c8fdc3e092ff3756da44cbb3019c90d9b3dc6c7618c3e383ffa93",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-234-09b8706-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-237-ce18f64-mac.zip",
         "sizeMb": 124,
-        "bytes": 129532564,
-        "sha256": "c11222d4c9e5cd2d5528c1924965d5d94c0856d13b8fd4c48f949dbe0dba9c5a"
+        "bytes": 129550807,
+        "sha256": "a79b07cad49a7fcdba8e265535c60feaa9a2dfe88489cc4f05cf9fee0453f865"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
