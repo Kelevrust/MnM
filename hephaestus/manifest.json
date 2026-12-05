@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-230-1feff0f.apk",
-      "version": "0.1.230",
-      "code": 230,
-      "sha": "1feff0f",
-      "title": "feat(core): Faster than Sound and Hand Speed, Cliff's answer for Jabs under Interference, with Innate and a free next card (#234)",
-      "date": "2026-12-04T21:54:31Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-232-2dcb472.apk",
+      "version": "0.1.232",
+      "code": 232,
+      "sha": "2dcb472",
+      "title": "feat(phone): builds read MnM's manifest for their updates, and their button opens their channel's release there (#236)",
+      "date": "2026-12-05T02:15:58Z",
       "sizeMb": 99,
       "bytes": 104182396,
-      "sha256": "92c5d32519dc4489a17d7bb16ab6ebc2263db0a7fd467d7a36841750f234bbe6",
+      "sha256": "44d4fe264581a6c1ad3304febf4ac4ce4bbad711851f4612e5d1ccc089f2357e",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-230-1feff0f-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-232-2dcb472-windows.zip",
         "sizeMb": 74,
-        "bytes": 77316328,
-        "sha256": "efd2ef8bd411a3f1353c48221311f4c1f01bc34469ef47030cda6df7a0e99666",
+        "bytes": 77317080,
+        "sha256": "32ac0a97458a15221f540e99f328b7a83861284f3e679284fdca1e734e16b2f9",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-230-1feff0f-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-232-2dcb472-mac.zip",
         "sizeMb": 124,
-        "bytes": 129527891,
-        "sha256": "0e23de36b12f2fddf01cf914a18f47ce3e33ceafcb8743e87b876d15201ddf23"
+        "bytes": 129529255,
+        "sha256": "9adccb2b6cad4da3497aeb6155daf3d9ca97bcf969d19d0263049792e7819f80"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
