@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-252-3a10bf2.apk",
-      "version": "0.1.252",
-      "code": 252,
-      "sha": "3a10bf2",
-      "title": "feat(game): sideways, the bar has SEE THE MAP in a room (#258)",
-      "date": "2026-12-06T03:27:09Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-254-0e91eaf.apk",
+      "version": "0.1.254",
+      "code": 254,
+      "sha": "0e91eaf",
+      "title": "feat(game): the map is a drawn route: a mark for each room, the hero's way lit, the boss standing at its end (#262)",
+      "date": "2026-12-06T16:18:43Z",
       "sizeMb": 100,
-      "bytes": 104768400,
-      "sha256": "9b24b62a60b7864a8701a85ed429636f05d1a7dce37a26277f381b1d24bc5bfa",
+      "bytes": 104793607,
+      "sha256": "4b0faf521c66f67a3abaf2dfd2f7eb65e33508fac328839bc8b5d267bb4d6c8b",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-252-3a10bf2-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-254-0e91eaf-windows.zip",
         "sizeMb": 74,
-        "bytes": 77877898,
-        "sha256": "4aa9b91987f0e165c61021fa9529bd9d70da3679968e6f3ed2a03d791bf12e1c",
+        "bytes": 77900202,
+        "sha256": "7f21ac1ac4e9bfe247069aa2118d1559ec1115863ac4dbf88a607c92a89e4239",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-252-3a10bf2-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-254-0e91eaf-mac.zip",
         "sizeMb": 124,
-        "bytes": 130177334,
-        "sha256": "9aa703346415f62acc686cb01b85556fc119cf91e819e706209900aab8af1b54"
+        "bytes": 130215810,
+        "sha256": "13d90d2e52845fff50f58d56d052a8342ebaeb2b56878094d5b10b80d877874a"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
