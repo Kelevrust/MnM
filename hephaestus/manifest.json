@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-274-30373ae.apk",
-      "version": "0.1.274",
-      "code": 274,
-      "sha": "30373ae",
-      "title": "feat(magnetokinetic): Centrifuge draws a card for every 3 Scrap played, and Magnetic Buffer keeps Scrap out of the turn's count (#280)",
-      "date": "2026-12-07T19:20:29Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-278-97eb5cb.apk",
+      "version": "0.1.278",
+      "code": 278,
+      "sha": "97eb5cb",
+      "title": "feat(game): upright, the map takes the screen and the room's panel is as tall as what it says (#282)",
+      "date": "2026-12-07T23:19:59Z",
       "sizeMb": 100,
-      "bytes": 104826375,
-      "sha256": "c87cf258ffff729849cfadeb55a4b85e16e00a3c60e0a6730d0b41f7584a6d88",
+      "bytes": 104834567,
+      "sha256": "4bf44a02c84454ae09cea19141df8e6c9b87d925f5d06639573816eaa7f85c75",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-274-30373ae-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-278-97eb5cb-windows.zip",
         "sizeMb": 74,
-        "bytes": 77932212,
-        "sha256": "e30eb5026e0fff0212d72d6819bdca29fbf21f6c961d262e498970a7c8936fa3",
+        "bytes": 77939971,
+        "sha256": "e3980ce8efc97bfc2f7e3555dd5fc1414970d170880595058410f85066402e1f",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-274-30373ae-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-278-97eb5cb-mac.zip",
         "sizeMb": 124,
-        "bytes": 130278222,
-        "sha256": "196e7405624d992cb153240e605c32375ffc1e161b093c20a2752edbf19e0441"
+        "bytes": 130294844,
+        "sha256": "ea27718af84db04e225f1656512cbbc6426d2af37c53560453b3706b40f1e83f"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
