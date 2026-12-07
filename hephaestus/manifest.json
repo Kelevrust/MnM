@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-261-ebbeddd.apk",
-      "version": "0.1.261",
-      "code": 261,
-      "sha": "ebbeddd",
-      "title": "content(magnetokinetic): the set is sized on the bots, and four cards create their Scrap in your hand (#265)",
-      "date": "2026-12-07T02:43:32Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-263-02076aa.apk",
+      "version": "0.1.263",
+      "code": 263,
+      "sha": "02076aa",
+      "title": "feat(core): Magnetokinetic's two gadgets, Magnet Mine and Rail Slug, the first bound to a powerset (#267)",
+      "date": "2026-12-07T03:06:04Z",
       "sizeMb": 100,
-      "bytes": 104801799,
-      "sha256": "a3a6489ebcd3bef9dc1f518581a05c3a839c310416098939e9b8f3df0f93e659",
+      "bytes": 104805895,
+      "sha256": "a97dc6edd199c741e3ec21bdd47172e7d212b4d8301715beee4d7a14e1043aa5",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-261-ebbeddd-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-263-02076aa-windows.zip",
         "sizeMb": 74,
-        "bytes": 77907899,
-        "sha256": "db6452eaa1105ee342ee52e156fa02aecd4af66a2ec1f020e83e092adc80b90b",
+        "bytes": 77912049,
+        "sha256": "22f949cb4f2d322b92b72c50721efd4ca828bfc1ec3948c2600fac7884ef7ce5",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-261-ebbeddd-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-263-02076aa-mac.zip",
         "sizeMb": 124,
-        "bytes": 130231794,
-        "sha256": "0f958d711d208025af41faba791ca6b4db9ad1ad9429f75a4c4485d86da72da0"
+        "bytes": 130240817,
+        "sha256": "3dc923dc6fd0a675df08210c23a139e1816a181d82cf7b5f2131658d389bc007"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
