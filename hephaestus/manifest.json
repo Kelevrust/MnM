@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-265-4dc87e5.apk",
-      "version": "0.1.265",
-      "code": 265,
-      "sha": "4dc87e5",
-      "title": "content(magnetokinetic): a Scrap hits for 4 (#271)",
-      "date": "2026-12-07T03:28:20Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-267-9ce1ee5.apk",
+      "version": "0.1.267",
+      "code": 267,
+      "sha": "9ce1ee5",
+      "title": "feat(magnetokinetic): its six other fusions, one with each set: Ball Bearings, Boilerplate, Smelter, Anchor Chain, Autoloader and Meteorite (#273)",
+      "date": "2026-12-07T03:41:51Z",
       "sizeMb": 100,
       "bytes": 104809991,
-      "sha256": "ca13b7bc083b37703df078695be3b4b8e3e4fa89c061467cebde82b9cf324cd2",
+      "sha256": "a6aa0745384f582592058e99337b7ada0fd17fe79b1466a602d698a693003ed0",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-265-4dc87e5-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-267-9ce1ee5-windows.zip",
         "sizeMb": 74,
-        "bytes": 77912469,
-        "sha256": "12ae6fb942b1cf5de2a5b13522b37fb8f4eec3a3b319cb9859ddb3ab56bb4aab",
+        "bytes": 77914709,
+        "sha256": "8fcba2c04fcf68264272953d9fc87dfe23af66b4adf471762a5392ff69a9fcf5",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-265-4dc87e5-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-267-9ce1ee5-mac.zip",
         "sizeMb": 124,
-        "bytes": 130241823,
-        "sha256": "2817826e052550b03d40765684bc89aefec1efe142f0390fdba1e4d0494e5392"
+        "bytes": 130245905,
+        "sha256": "45afc90d888a551d0185cceef7a741842406aa15de2ba7f58424c34039d05f41"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
