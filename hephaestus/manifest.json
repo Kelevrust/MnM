@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-263-02076aa.apk",
-      "version": "0.1.263",
-      "code": 263,
-      "sha": "02076aa",
-      "title": "feat(core): Magnetokinetic's two gadgets, Magnet Mine and Rail Slug, the first bound to a powerset (#267)",
-      "date": "2026-12-07T03:06:04Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-265-4dc87e5.apk",
+      "version": "0.1.265",
+      "code": 265,
+      "sha": "4dc87e5",
+      "title": "content(magnetokinetic): a Scrap hits for 4 (#271)",
+      "date": "2026-12-07T03:28:20Z",
       "sizeMb": 100,
-      "bytes": 104805895,
-      "sha256": "a97dc6edd199c741e3ec21bdd47172e7d212b4d8301715beee4d7a14e1043aa5",
+      "bytes": 104809991,
+      "sha256": "ca13b7bc083b37703df078695be3b4b8e3e4fa89c061467cebde82b9cf324cd2",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-263-02076aa-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-265-4dc87e5-windows.zip",
         "sizeMb": 74,
-        "bytes": 77912049,
-        "sha256": "22f949cb4f2d322b92b72c50721efd4ca828bfc1ec3948c2600fac7884ef7ce5",
+        "bytes": 77912469,
+        "sha256": "12ae6fb942b1cf5de2a5b13522b37fb8f4eec3a3b319cb9859ddb3ab56bb4aab",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-263-02076aa-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-265-4dc87e5-mac.zip",
         "sizeMb": 124,
-        "bytes": 130240817,
-        "sha256": "3dc923dc6fd0a675df08210c23a139e1816a181d82cf7b5f2131658d389bc007"
+        "bytes": 130241823,
+        "sha256": "2817826e052550b03d40765684bc89aefec1efe142f0390fdba1e4d0494e5392"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
