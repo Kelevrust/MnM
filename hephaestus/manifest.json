@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-308-4f266e8.apk",
-      "version": "0.1.308",
-      "code": 308,
-      "sha": "4f266e8",
-      "title": "docs(records): Cliff's PC is a designer's install, and brief 39 holds the first run sent as it ended (#314)",
-      "date": "2026-12-08T15:52:47Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-310-a13b5bb.apk",
+      "version": "0.1.310",
+      "code": 310,
+      "sha": "a13b5bb",
+      "title": "feat(core): kept copies: an elite or a boss offers the copies made in its fight, TRAIN picks SHARPEN or LIGHTEN, and the save and the run log go to version 18 (#316)",
+      "date": "2026-12-08T17:05:26Z",
       "sizeMb": 100,
-      "bytes": 105247322,
-      "sha256": "2d21f608c34dfca757c4a2846d5e095db6c9d654d90968536ae289b666898ef0",
+      "bytes": 105255514,
+      "sha256": "416910d1bc4615bfaf5417e7190b23cb9eb96cdc9a46cbe389c31322032cd8d8",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-308-4f266e8-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-310-a13b5bb-windows.zip",
         "sizeMb": 75,
-        "bytes": 78315487,
-        "sha256": "5b86ee3cde5411933d71acd8b3d0f552c31bcac32a37898f937f7da012331b61",
+        "bytes": 78327856,
+        "sha256": "e3d845bdb8eca813e485fdf9e29e88c232374e3de9750ed334b491855ecc1e34",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-308-4f266e8-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-310-a13b5bb-mac.zip",
         "sizeMb": 125,
-        "bytes": 130774270,
-        "sha256": "bee8225caa09520d92e58ca6f1cd415a149b076e95cdf5b6f40c96eafcedec35"
+        "bytes": 130794424,
+        "sha256": "6ad1caf46904248ecdbd52f66b628d030f9ea4f469b2f8367a2ce55dd037e9c7"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
