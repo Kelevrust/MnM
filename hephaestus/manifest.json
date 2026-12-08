@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-310-a13b5bb.apk",
-      "version": "0.1.310",
-      "code": 310,
-      "sha": "a13b5bb",
-      "title": "feat(core): kept copies: an elite or a boss offers the copies made in its fight, TRAIN picks SHARPEN or LIGHTEN, and the save and the run log go to version 18 (#316)",
-      "date": "2026-12-08T17:05:26Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-312-1408a69.apk",
+      "version": "0.1.312",
+      "code": 312,
+      "sha": "1408a69",
+      "title": "feat(core): Power Mimic's augments, gadgets and fusions: Primer and four, Culture Dish and Biopsy Needle, nine fusions, all of wave 9 (#318)",
+      "date": "2026-12-08T20:13:18Z",
       "sizeMb": 100,
-      "bytes": 105255514,
-      "sha256": "416910d1bc4615bfaf5417e7190b23cb9eb96cdc9a46cbe389c31322032cd8d8",
+      "bytes": 105267802,
+      "sha256": "89bc1ca4b9a0f5a85451d395c2b62f0c457f5f86653bd934b493ca9fe032d6ee",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-310-a13b5bb-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-312-1408a69-windows.zip",
         "sizeMb": 75,
-        "bytes": 78327856,
-        "sha256": "e3d845bdb8eca813e485fdf9e29e88c232374e3de9750ed334b491855ecc1e34",
+        "bytes": 78336722,
+        "sha256": "62b9d357e1b3f3f9a9ca4ce736c8677620336e536fc72d3570e2e5bd7554b1e9",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-310-a13b5bb-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-312-1408a69-mac.zip",
         "sizeMb": 125,
-        "bytes": 130794424,
-        "sha256": "6ad1caf46904248ecdbd52f66b628d030f9ea4f469b2f8367a2ce55dd037e9c7"
+        "bytes": 130814471,
+        "sha256": "fbd84f34a312d650af95d8ba2eccb3e500a4b03b19360ae35696c9f7c931ca9d"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
