@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-280-e3df7eb.apk",
-      "version": "0.1.280",
-      "code": 280,
-      "sha": "e3df7eb",
-      "title": "feat(game): a Transmute that asks shows what goes in and the card that asks, with Alchemy's flask between (#285)",
-      "date": "2026-12-08T00:09:23Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-284-1903740.apk",
+      "version": "0.1.284",
+      "code": 284,
+      "sha": "1903740",
+      "title": "feat(alchemy): its eight fusions, one with each set, in wave 8 (#289)",
+      "date": "2026-12-08T00:49:41Z",
       "sizeMb": 100,
-      "bytes": 104851247,
-      "sha256": "97a55a9ea514daa8b9521f2fdafbe25f2839fd4044af2aa6a6d0a3dbfe9af43a",
+      "bytes": 104855343,
+      "sha256": "081c8672c1e625523c354623585eb10ff7a344082a8a801d2f6e88ae23c363e5",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-280-e3df7eb-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-284-1903740-windows.zip",
         "sizeMb": 74,
-        "bytes": 77955780,
-        "sha256": "14819437895d1bb417819640667f3c4c0041a2616867d2b5b41ab8ce42cf8c89",
+        "bytes": 77958335,
+        "sha256": "43b747a23157f0972848766d9266fcc5f219b416435df32c8eb21a8d5d43e23d",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-280-e3df7eb-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-284-1903740-mac.zip",
         "sizeMb": 124,
-        "bytes": 130323192,
-        "sha256": "165541f9dc006b780f5d2bcfc63aec001d6a552c78b988c85db621c574232064"
+        "bytes": 130328884,
+        "sha256": "0ab941844c9fdc83d0b12446d363ba048e29cc3f3a0a126c202a103cf979ed1e"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
