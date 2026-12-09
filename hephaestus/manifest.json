@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-318-7b4a7a9.apk",
-      "version": "0.1.318",
-      "code": 318,
-      "sha": "7b4a7a9",
-      "title": "feat(core): a Siphon takes part of a move too big for it, Recessive Gene, and the Siphons at 8 of size an energy (#324)",
-      "date": "2026-12-09T02:19:05Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-319-7fe25e9.apk",
+      "version": "0.1.319",
+      "code": 319,
+      "sha": "7fe25e9",
+      "title": "fix(core): a Transmute takes no card it doesn't need, so under Transcription a Strike beside a copy stays in hand (#325)",
+      "date": "2026-12-09T03:13:11Z",
       "sizeMb": 100,
       "bytes": 105342191,
-      "sha256": "e007e332bb71d3868f69bd3dc47fe1d27936e6e13eb0cd75732ce24f92af5eba",
+      "sha256": "7ab83f58da107c91e311afc50c013fd1ed222d1f744b057f0cb4e5ec0c2870f2",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-318-7b4a7a9-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-319-7fe25e9-windows.zip",
         "sizeMb": 75,
-        "bytes": 78407555,
-        "sha256": "f66d2f646ae5665468eea36e51413b286f0f116aaf635d8fcc485cc7515570f0",
+        "bytes": 78407783,
+        "sha256": "bd59ab828c0c5af315e2086d84f59994835dde325b58da0f8f765b30d906e30b",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-318-7b4a7a9-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-319-7fe25e9-mac.zip",
         "sizeMb": 125,
-        "bytes": 130900125,
-        "sha256": "243b221eb09d7b1b70782349702705c85ac9b68bbd5f90b27165819cb58ef54d"
+        "bytes": 130900534,
+        "sha256": "6dce89db0e80e110cba7907becb64b9f197a6680b7f6affdff172b9d0bccbaa8"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
