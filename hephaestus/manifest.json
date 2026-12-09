@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-316-e1e8c52.apk",
-      "version": "0.1.316",
-      "code": 316,
-      "sha": "e1e8c52",
-      "title": "feat(core): Rookie Badge starts at 1 Might and gains 1 for each elite won, up to a Veteran Badge of 4 (#322)",
-      "date": "2026-12-09T01:35:07Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-318-7b4a7a9.apk",
+      "version": "0.1.318",
+      "code": 318,
+      "sha": "7b4a7a9",
+      "title": "feat(core): a Siphon takes part of a move too big for it, Recessive Gene, and the Siphons at 8 of size an energy (#324)",
+      "date": "2026-12-09T02:19:05Z",
       "sizeMb": 100,
-      "bytes": 105333999,
-      "sha256": "dadfc2064de0adcc9be6e4d03702de458f86c6b8e4a9a04596494068a647fc77",
+      "bytes": 105342191,
+      "sha256": "e007e332bb71d3868f69bd3dc47fe1d27936e6e13eb0cd75732ce24f92af5eba",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-316-e1e8c52-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-318-7b4a7a9-windows.zip",
         "sizeMb": 75,
-        "bytes": 78400889,
-        "sha256": "bdbc27a833b58d93fc6e77e4c02a2dbed1379f78391156dfdac76cfa16808fec",
+        "bytes": 78407555,
+        "sha256": "f66d2f646ae5665468eea36e51413b286f0f116aaf635d8fcc485cc7515570f0",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-316-e1e8c52-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-318-7b4a7a9-mac.zip",
         "sizeMb": 125,
-        "bytes": 130884903,
-        "sha256": "c06538ef5ffef3f74fb5aabdb6a71d7a5d2046e0da7ae4ba355c5c0976d8cc3b"
+        "bytes": 130900125,
+        "sha256": "243b221eb09d7b1b70782349702705c85ac9b68bbd5f90b27165819cb58ef54d"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
