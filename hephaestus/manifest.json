@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-319-7fe25e9.apk",
-      "version": "0.1.319",
-      "code": 319,
-      "sha": "7fe25e9",
-      "title": "fix(core): a Transmute takes no card it doesn't need, so under Transcription a Strike beside a copy stays in hand (#325)",
-      "date": "2026-12-09T03:13:11Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-320-f197169.apk",
+      "version": "0.1.320",
+      "code": 320,
+      "sha": "f197169",
+      "title": "feat(core): Bleed ticks on every hit of an enemy's attack and drops once a move, for runs from wave 12 (#326)",
+      "date": "2026-12-09T05:10:16Z",
       "sizeMb": 100,
       "bytes": 105342191,
-      "sha256": "7ab83f58da107c91e311afc50c013fd1ed222d1f744b057f0cb4e5ec0c2870f2",
+      "sha256": "cd551f6ceb238ff2042f8d23481318c22da6df8bfa963cd8ac5b920e915eef55",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-319-7fe25e9-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-320-f197169-windows.zip",
         "sizeMb": 75,
-        "bytes": 78407783,
-        "sha256": "bd59ab828c0c5af315e2086d84f59994835dde325b58da0f8f765b30d906e30b",
+        "bytes": 78409263,
+        "sha256": "7ab33c9c82f3f20d64f73e7397d0c4c99d6d346bb77e261fc5836a65100967b8",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-319-7fe25e9-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-320-f197169-mac.zip",
         "sizeMb": 125,
-        "bytes": 130900534,
-        "sha256": "6dce89db0e80e110cba7907becb64b9f197a6680b7f6affdff172b9d0bccbaa8"
+        "bytes": 130903747,
+        "sha256": "62d13e9825ba39844d94e8d4aa06b22587ebf62b2eedf598d4230a445de03ff1"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
