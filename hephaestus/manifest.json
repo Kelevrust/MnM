@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-315-e43e52e.apk",
-      "version": "0.1.315",
-      "code": 315,
-      "sha": "e43e52e",
-      "title": "feat(game): a won fight's reward has a drawing, the beaten enemy's helmet and three lit cards (#321)",
-      "date": "2026-12-09T00:45:55Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-316-e1e8c52.apk",
+      "version": "0.1.316",
+      "code": 316,
+      "sha": "e1e8c52",
+      "title": "feat(core): Rookie Badge starts at 1 Might and gains 1 for each elite won, up to a Veteran Badge of 4 (#322)",
+      "date": "2026-12-09T01:35:07Z",
       "sizeMb": 100,
-      "bytes": 105329903,
-      "sha256": "684bfb4165993f83cc1928540cf3881600dae61bfe5afd9a750dafe5456a8d29",
+      "bytes": 105333999,
+      "sha256": "dadfc2064de0adcc9be6e4d03702de458f86c6b8e4a9a04596494068a647fc77",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-315-e43e52e-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-316-e1e8c52-windows.zip",
         "sizeMb": 75,
-        "bytes": 78398309,
-        "sha256": "54057e7abcd2bbbe357b789a3220ba14f139da6d7f8807a092d942528691d1f0",
+        "bytes": 78400889,
+        "sha256": "bdbc27a833b58d93fc6e77e4c02a2dbed1379f78391156dfdac76cfa16808fec",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-315-e43e52e-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-316-e1e8c52-mac.zip",
         "sizeMb": 125,
-        "bytes": 130878911,
-        "sha256": "aab9f2ce4b8bd78c1f727395f361695a2c3f82735120bff156da34eb5b3cd69a"
+        "bytes": 130884903,
+        "sha256": "c06538ef5ffef3f74fb5aabdb6a71d7a5d2046e0da7ae4ba355c5c0976d8cc3b"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
