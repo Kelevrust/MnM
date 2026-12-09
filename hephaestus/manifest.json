@@ -38,23 +38,23 @@
       "code": 314,
       "sha": "4d5425f",
       "title": "fix(bots): a bot closing its turn answers every pick left open, Graft's second too (#320)",
-      "date": "2026-12-08T22:05:45Z",
+      "date": "2026-12-09T00:36:21Z",
       "sizeMb": 100,
       "bytes": 105267802,
-      "sha256": "9561ecfc07de48f5ec3c2a5a8e296e261c0467a516256748b95de20783f010e9",
+      "sha256": "82af2ff7f082991f44952f554b3e704cbc633e6953a631ea72497d87d5acf3bc",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-314-4d5425f-windows.zip",
         "sizeMb": 75,
-        "bytes": 78339123,
-        "sha256": "147055364639b99f05e8496b0ad0c631e69de0ca3fa355fcb38e060bf8cf9fc7",
+        "bytes": 78339122,
+        "sha256": "3a823694aace0eabe1973b74416fdc3796b877e31f5ff412784785cc546ca47b",
         "updater": 1
       },
       "mac": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-314-4d5425f-mac.zip",
         "sizeMb": 125,
-        "bytes": 130819747,
-        "sha256": "8cf56f18c1e5c53115fc9a7c07f4660a6fc0f50bc182ab3db85237fac921729f"
+        "bytes": 130819733,
+        "sha256": "f8b1eac35db304e2342068e9fd7829bee57965d003a53890b8f03db2b5002d6f"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
