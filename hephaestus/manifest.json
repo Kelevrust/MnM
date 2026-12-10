@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-329-3753510.apk",
-      "version": "0.1.329",
-      "code": 329,
-      "sha": "3753510",
-      "title": "feat(core): Regeneration's augments, gadgets and fusions: Born Healer, four augments, two gadgets and ten fusions of wave 14 (#335)",
-      "date": "2026-12-10T14:12:49Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-334-5855763.apk",
+      "version": "0.1.334",
+      "code": 334,
+      "sha": "5855763",
+      "title": "feat(core): Sunder doubles Cleave's hit on a drone, for runs from wave 15 (#340)",
+      "date": "2026-12-10T20:57:07Z",
       "sizeMb": 100,
       "bytes": 105374959,
-      "sha256": "52429baa83a39b6fa200b9168370bc3423e0ff84adc9a5fb1b316ee2d8d0dec3",
+      "sha256": "062295370314a372c2344251d20a328c4e60688b0ae671ef63fbace550a52c2b",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-329-3753510-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-334-5855763-windows.zip",
         "sizeMb": 75,
-        "bytes": 78439741,
-        "sha256": "3a9877c55f810488df6e2aafa7cf59e2a9eb3c1c5df9e64ca4b9590e7e96939f",
+        "bytes": 78440634,
+        "sha256": "24bbb15f9d42428f0386a31bebab811759aa74f653f1cebe28fa92d509315663",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-329-3753510-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-334-5855763-mac.zip",
         "sizeMb": 125,
-        "bytes": 130963366,
-        "sha256": "5f490cd2901e36406f1404062620ed0c573215973d789e90b1b7251cb305c68f"
+        "bytes": 130965132,
+        "sha256": "4820177310c3eb5ade4008fa6950b540525105cb58cdced56500cbb342df7e89"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
