@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-341-e7472fd.apk",
-      "version": "0.1.341",
-      "code": 341,
-      "sha": "e7472fd",
-      "title": "fix(core): every augment offer honors replaces, the Briefing's starters and the boss trophies too (#349)",
-      "date": "2026-12-10T22:31:27Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-342-f977c33.apk",
+      "version": "0.1.342",
+      "code": 342,
+      "sha": "f977c33",
+      "title": "feat(game): an enemy's cast shows in its intent, and Regen, Bleed and Adapt show on the plates (#348)",
+      "date": "2026-12-10T22:44:40Z",
       "sizeMb": 100,
-      "bytes": 105374959,
-      "sha256": "a75bc1d531552cadedfa3f44103813f929c82d546fda8899342c46f51527808f",
+      "bytes": 105379055,
+      "sha256": "e49dfaf7bd068c680be8055511d6e17f2385b8e6d982e6b0afb7385a6b51cb9c",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-341-e7472fd-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-342-f977c33-windows.zip",
         "sizeMb": 75,
-        "bytes": 78441445,
-        "sha256": "a2df160428c62f3354c3b7734c5cf851dabce00cb5b31605deff460c76c06556",
+        "bytes": 78447308,
+        "sha256": "993413d7da46d381e0d5518dcf04710c1a4dcd0104738cde417df5d829b158cd",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-341-e7472fd-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-342-f977c33-mac.zip",
         "sizeMb": 125,
-        "bytes": 130966690,
-        "sha256": "84ddaa28625337f94f67971315ddb4b6dea5ad952a33276aca4475e517fec253"
+        "bytes": 130977483,
+        "sha256": "ab338f112864453cd45b39629ef482a19d18d1f4c7d1ae88b733b356782b549a"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
