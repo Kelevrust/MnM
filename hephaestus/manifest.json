@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-334-5855763.apk",
-      "version": "0.1.334",
-      "code": 334,
-      "sha": "5855763",
-      "title": "feat(core): Sunder doubles Cleave's hit on a drone, for runs from wave 15 (#340)",
-      "date": "2026-12-10T20:57:07Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-341-e7472fd.apk",
+      "version": "0.1.341",
+      "code": 341,
+      "sha": "e7472fd",
+      "title": "fix(core): every augment offer honors replaces, the Briefing's starters and the boss trophies too (#349)",
+      "date": "2026-12-10T22:31:27Z",
       "sizeMb": 100,
       "bytes": 105374959,
-      "sha256": "062295370314a372c2344251d20a328c4e60688b0ae671ef63fbace550a52c2b",
+      "sha256": "a75bc1d531552cadedfa3f44103813f929c82d546fda8899342c46f51527808f",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-334-5855763-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-341-e7472fd-windows.zip",
         "sizeMb": 75,
-        "bytes": 78440634,
-        "sha256": "24bbb15f9d42428f0386a31bebab811759aa74f653f1cebe28fa92d509315663",
+        "bytes": 78441445,
+        "sha256": "a2df160428c62f3354c3b7734c5cf851dabce00cb5b31605deff460c76c06556",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-334-5855763-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-341-e7472fd-mac.zip",
         "sizeMb": 125,
-        "bytes": 130965132,
-        "sha256": "4820177310c3eb5ade4008fa6950b540525105cb58cdced56500cbb342df7e89"
+        "bytes": 130966690,
+        "sha256": "84ddaa28625337f94f67971315ddb4b6dea5ad952a33276aca4475e517fec253"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
