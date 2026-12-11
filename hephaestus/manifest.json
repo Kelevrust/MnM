@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-353-cbd4531.apk",
-      "version": "0.1.353",
-      "code": 353,
-      "sha": "cbd4531",
-      "title": "fix(game): under Inured the hero's Adapt chips give the cut the fight takes, not the count (#363)",
-      "date": "2026-12-11T02:55:25Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-356-8d2dfad.apk",
+      "version": "0.1.356",
+      "code": 356,
+      "sha": "8d2dfad",
+      "title": "feat(core): enemies put Burn and Bleed on you in runs from wave 16 (#366)",
+      "date": "2026-12-11T03:44:33Z",
       "sizeMb": 101,
       "bytes": 105424407,
-      "sha256": "90d02c32ad9de9b40f831fe0d8f29441d5d330e489d4e2bb10019dc2e0d1a654",
+      "sha256": "60aff77e54790f687057a550cb3aea36f02f41ad5e715009f6a33f2a270a60b3",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-353-cbd4531-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-356-8d2dfad-windows.zip",
         "sizeMb": 75,
-        "bytes": 78493699,
-        "sha256": "ea0ea6a5201f060d660c82584eb31848060f303e668b2e57d00d5e11f505d3f1",
+        "bytes": 78494086,
+        "sha256": "4f83cc2ac9313f718746a6814a127f415b011ee6dd99bc0b5c5f5929006af772",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-353-cbd4531-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-356-8d2dfad-mac.zip",
         "sizeMb": 125,
-        "bytes": 131060907,
-        "sha256": "5610b484287133541098e3e52d735065eeb0929dc52fa8fc219226f3a15deb8f"
+        "bytes": 131061733,
+        "sha256": "14faba91072238cd36db3c4f5e749e58e5d43fd76967f3892c53406ac84a49f4"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
