@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-359-b9cba24.apk",
-      "version": "0.1.359",
-      "code": 359,
-      "sha": "b9cba24",
-      "title": "fix(core): Opening Salvo doubles only the first Attack card you play, not a Rush or a fired Scrap before it (#368)",
-      "date": "2026-12-11T05:36:55Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-360-4adedbe.apk",
+      "version": "0.1.360",
+      "code": 360,
+      "sha": "4adedbe",
+      "title": "feat(game): sideways, the figures check stands its figures far and near, and its readout says what its two times are (#371)",
+      "date": "2026-12-11T14:45:17Z",
       "sizeMb": 103,
       "bytes": 108068221,
-      "sha256": "06b027c5fdb048047fdf7b3049c2c4a54339ff2be8a3002e6c3602f7cc9ea2c8",
+      "sha256": "5b39da7f8a5a8f79c4d0cf4be831a34206c2f1b1c17ee464a6c59f317d8eb9dc",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-359-b9cba24-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-360-4adedbe-windows.zip",
         "sizeMb": 77,
-        "bytes": 81101414,
-        "sha256": "e8952e7f55e766b1f3928ea6fc5048095e12f4391dc2b3379b60aea5deabc5af",
+        "bytes": 81101735,
+        "sha256": "a23514b612a91c897d1d440ed3501276561078b3fd130df4707b7a2f244beeee",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-359-b9cba24-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-360-4adedbe-mac.zip",
         "sizeMb": 128,
-        "bytes": 133709159,
-        "sha256": "2054716411f349bf892a01a7cc4d9170db81e43bc451ba3c152befdc09ca1cab"
+        "bytes": 133709875,
+        "sha256": "d13db9cd24d53ebc44af59009bab2ea9e9945d26eba60033d78f76b90f084967"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
