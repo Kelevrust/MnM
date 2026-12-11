@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-372-bfcfc54.apk",
-      "version": "0.1.372",
-      "code": 372,
-      "sha": "bfcfc54",
-      "title": "feat(core): Kinetic Absorption goes on heroes, thirteenth on hero_sets, with Soak's and Redirect's rules and the tower's words for your Soak (#384)",
-      "date": "2026-12-11T21:21:32Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-375-b6b2802.apk",
+      "version": "0.1.375",
+      "code": 375,
+      "sha": "b6b2802",
+      "title": "fix(core): asking whether a Siphon with nothing to take can be played writes nothing in the fight's log (#388)",
+      "date": "2026-12-11T23:43:02Z",
       "sizeMb": 103,
       "bytes": 108125644,
-      "sha256": "5cdd54dbf03411b0fd7c3d21359afb4d5261b69cdeaf06607fe36c82e7cb8789",
+      "sha256": "6d1bcd185f383cb9f37f9437087b735e06563bd0fade95fc13d46e34b054baea",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-372-bfcfc54-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-375-b6b2802-windows.zip",
         "sizeMb": 77,
-        "bytes": 81157697,
-        "sha256": "8765268b24e05abc5870340b7cad04edb76b8e6def4214a84133fd665b647e1e",
+        "bytes": 81159215,
+        "sha256": "df61430877a83064410cb4c756d3b4e36d4e7d6e2404ac9570fa6756830e5a18",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-372-bfcfc54-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-375-b6b2802-mac.zip",
         "sizeMb": 128,
-        "bytes": 133820886,
-        "sha256": "e8252c38e726e85947e50008d004ec017ec67716e401947f07b70deb930a1148"
+        "bytes": 133824766,
+        "sha256": "bbadddbdf02c06a1a31040d1e7c7ecec80748da845678e5880f832a626af0924"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
