@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-365-394f2b3.apk",
-      "version": "0.1.365",
-      "code": 365,
-      "sha": "394f2b3",
-      "title": "fix(core): under Purge the intent shows the hit as it lands, after the enemy sheds half its Weight (#375)",
-      "date": "2026-12-11T16:58:35Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-368-d1f58dc.apk",
+      "version": "0.1.368",
+      "code": 368,
+      "sha": "d1f58dc",
+      "title": "docs(records): the handoff after #372, #374 and #377, with Sonic's part 5 Liked at its defaults (#379)",
+      "date": "2026-12-11T18:29:56Z",
       "sizeMb": 103,
-      "bytes": 108105164,
-      "sha256": "adcfaa189dce98b7356eb77af2190d5262ce6d5497fd0396d29a96cad33d36f2",
+      "bytes": 108113356,
+      "sha256": "890b77220f47748fc4e7b647f5fa228a2a63de5e56806f63a386bc6d67e8ad89",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-365-394f2b3-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-368-d1f58dc-windows.zip",
         "sizeMb": 77,
-        "bytes": 81139835,
-        "sha256": "d55fd9737fbac261f35e6f20b11a4b9954f1d7f69b63e29b50d7e0921e99f3c5",
+        "bytes": 81146627,
+        "sha256": "fd9370657f67c61c62f09cb08b2f3e2d9186bb821ad37e79599b2980699555e0",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-365-394f2b3-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-368-d1f58dc-mac.zip",
         "sizeMb": 128,
-        "bytes": 133780139,
-        "sha256": "4745506dba2b88f8ed54c5db60755bee6ecb4438b3b6bd98d9a56f88f6a21f17"
+        "bytes": 133796585,
+        "sha256": "36c20a42f12eef62e8819d74c11843b0857dd258d26723566c52f80fe3cc3b31"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
