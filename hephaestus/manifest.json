@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-346-b7b678c.apk",
-      "version": "0.1.346",
-      "code": 346,
-      "sha": "b7b678c",
-      "title": "feat(game): Regeneration wears a stitched wound in bone, and Regen and Adapt print in its ink (#354)",
-      "date": "2026-12-11T00:01:55Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-347-77b9c57.apk",
+      "version": "0.1.347",
+      "code": 347,
+      "sha": "77b9c57",
+      "title": "fix(core): Score to Settle counts Inured's Adapt, and Stem Cell waits for a heal with a card to copy (#355)",
+      "date": "2026-12-11T00:14:53Z",
       "sizeMb": 101,
       "bytes": 105420311,
-      "sha256": "36dcd47e250f7c84553efac4d2748f9e191bb5ac92b2a0ee24259859f51ac6f4",
+      "sha256": "0e3fdf0479cf2c39d3a3662ce0ee87c3c64e06c281a3a8634c195538671a1570",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-346-b7b678c-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-347-77b9c57-windows.zip",
         "sizeMb": 75,
-        "bytes": 78487560,
-        "sha256": "f7952db56355ed6fddab2c6a8c78b4a65d09d574a4b98d5d71f5c7c2b84221d7",
+        "bytes": 78487619,
+        "sha256": "fcd43d03fafc41914ffb91962b20b29f87d06c2b9ab8fe4de42ae715e621ced5",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-346-b7b678c-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-347-77b9c57-mac.zip",
         "sizeMb": 125,
-        "bytes": 131049085,
-        "sha256": "7f3fabbe440e5259c2b292406607a7832798d615d11bd81b1803f840c5cbb196"
+        "bytes": 131049457,
+        "sha256": "6c89f9c6a5a82abf65f4dcbc85fad2557799f94fffe44d34c9bc6bf925b9ae1b"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
