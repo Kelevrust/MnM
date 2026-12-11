@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-344-984d2ec.apk",
-      "version": "0.1.344",
-      "code": 344,
-      "sha": "984d2ec",
-      "title": "feat(core): Geokinetic's core behind hero_sets, a Golem between your Block and your HP, with Fault and Undermine (#351)",
-      "date": "2026-12-10T23:11:00Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-346-b7b678c.apk",
+      "version": "0.1.346",
+      "code": 346,
+      "sha": "b7b678c",
+      "title": "feat(game): Regeneration wears a stitched wound in bone, and Regen and Adapt print in its ink (#354)",
+      "date": "2026-12-11T00:01:55Z",
       "sizeMb": 101,
-      "bytes": 105399535,
-      "sha256": "dd7aac18a5e16669312e5cd83ab23f76c7a6156f1847c91d34361dd4defc5f6e",
+      "bytes": 105420311,
+      "sha256": "36dcd47e250f7c84553efac4d2748f9e191bb5ac92b2a0ee24259859f51ac6f4",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-344-984d2ec-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-346-b7b678c-windows.zip",
         "sizeMb": 75,
-        "bytes": 78467660,
-        "sha256": "1d516983cc7ad5e3a9d25e3cb7e2e07a85e7cfa27356763548c6b1e3026c2d06",
+        "bytes": 78487560,
+        "sha256": "f7952db56355ed6fddab2c6a8c78b4a65d09d574a4b98d5d71f5c7c2b84221d7",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-344-984d2ec-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-346-b7b678c-mac.zip",
         "sizeMb": 125,
-        "bytes": 131014824,
-        "sha256": "5f9f641ba8b47b0bb890d6106f5ae730a9b7a0478aac58b9e92cc0913c77cbca"
+        "bytes": 131049085,
+        "sha256": "7f3fabbe440e5259c2b292406607a7832798d615d11bd81b1803f840c5cbb196"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
