@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-390-efe095e.apk",
-      "version": "0.1.390",
-      "code": 390,
-      "sha": "efe095e",
-      "title": "feat(game): each intent shows its enemy's die, and MISSES or the Jinx it misses at; Jinx and Luck on the plates (#405)",
-      "date": "2026-12-12T04:34:48Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-395-ad9601a.apk",
+      "version": "0.1.395",
+      "code": 395,
+      "sha": "ad9601a",
+      "title": "docs(records): the handoff after #403, #404 and #405 and Test v0.1.390, with #406 ready and #400 replayed onto D-225 (#409)",
+      "date": "2026-12-12T16:14:27Z",
       "sizeMb": 103,
-      "bytes": 108236396,
-      "sha256": "d827bed021dcb0cc86be89f243b6826374196a074ea8474615d52f2e0407b330",
+      "bytes": 108248684,
+      "sha256": "07626ff4c21a2b4d9a46af3f04b0cc5f2081da986c3a2182503bf32bffb0411e",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-390-efe095e-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-395-ad9601a-windows.zip",
         "sizeMb": 78,
-        "bytes": 81272502,
-        "sha256": "3b4eedbb42f0f252a1e82ec2681389c453724614846b9bbc15a4c54cba1913d8",
+        "bytes": 81282079,
+        "sha256": "5452aad3f63a8e2dbccc391d98170f3a5088166a442b69e0ae5fd119f1b3b995",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-390-efe095e-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-395-ad9601a-mac.zip",
         "sizeMb": 128,
-        "bytes": 134045028,
-        "sha256": "21aae0df9292f1cef5c88b2ad3d79c8d8b334ff5f586050a090607317c7c865b"
+        "bytes": 134067711,
+        "sha256": "e230adbcbf049ddb02b8c74120c36583acdbbe5c799636e5be1d01d22d5e2a89"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
