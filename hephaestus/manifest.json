@@ -33,33 +33,33 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-399-1308b50.apk",
-      "version": "0.1.399",
-      "code": 399,
-      "sha": "1308b50",
-      "title": "feat(core): Blood halves Bleed on a Hemokinetic hero, rounded down, in runs from wave 20 (D-226) (#398)",
-      "date": "2026-12-12T22:21:07Z",
-      "sizeMb": 103,
-      "bytes": 108260972,
-      "sha256": "8b3b4b8b292f0addc985de0700bbd72e643be069bace3cebfd950659a59e8a47",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-400-7139a8c.apk",
+      "version": "0.1.400",
+      "code": 400,
+      "sha": "7139a8c",
+      "title": "feat(game): BODY 2 in SETTINGS stands every hero in the woman's body, in the same costume (#412)",
+      "date": "2026-12-12T22:46:29Z",
+      "sizeMb": 105,
+      "bytes": 109748600,
+      "sha256": "55f73ca147dd303f2c8431cda35921e4429c876cf72bec001fb35c0c3e8bab36",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-399-1308b50-windows.zip",
-        "sizeMb": 78,
-        "bytes": 81291930,
-        "sha256": "ac315ad550addefac3672d01f1ed25dfa0b2c45c796ef4447445d13806c7d13a",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-400-7139a8c-windows.zip",
+        "sizeMb": 79,
+        "bytes": 82741215,
+        "sha256": "576e2973360485b1317c42b0115b0577871b282c62ec7b8e99840b9d5c46ca41",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-399-1308b50-mac.zip",
-        "sizeMb": 128,
-        "bytes": 134088196,
-        "sha256": "e0afb12b37dd41c865fb0e9c2b14d8e0d4973daa70b5f9f59ec9d816f742bfeb"
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-400-7139a8c-mac.zip",
+        "sizeMb": 129,
+        "bytes": 135544179,
+        "sha256": "a772ee44492cf9e76c54a3706dfdf155e42499e64fc281fd3482864581be1583"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
-        "bytes": 322313,
-        "sha256": "a0c0a2007ef5fe787d55c063f7613faf61e0ddaa95fbc06539ce30e87655e4c2"
+        "bytes": 322314,
+        "sha256": "a248fe5e55d2dd2b9989ba5ff1b7d7066b92d56c6f568021d84f6df0111e7419"
       }
     }
   ]
