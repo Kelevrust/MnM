@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-395-ad9601a.apk",
-      "version": "0.1.395",
-      "code": 395,
-      "sha": "ad9601a",
-      "title": "docs(records): the handoff after #403, #404 and #405 and Test v0.1.390, with #406 ready and #400 replayed onto D-225 (#409)",
-      "date": "2026-12-12T16:14:27Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-398-5f31c48.apk",
+      "version": "0.1.398",
+      "code": 398,
+      "sha": "5f31c48",
+      "title": "feat(game): an intent shows its Block after Crack, Swell's Block has a chip and Rhythm's says CARRIES under Segue (#411)",
+      "date": "2026-12-12T21:00:03Z",
       "sizeMb": 103,
-      "bytes": 108248684,
-      "sha256": "07626ff4c21a2b4d9a46af3f04b0cc5f2081da986c3a2182503bf32bffb0411e",
+      "bytes": 108256876,
+      "sha256": "69581c2b8d0917f85c84133e37414cc2be4c6234abffd310fc56cc30e372ea09",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-395-ad9601a-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-398-5f31c48-windows.zip",
         "sizeMb": 78,
-        "bytes": 81282079,
-        "sha256": "5452aad3f63a8e2dbccc391d98170f3a5088166a442b69e0ae5fd119f1b3b995",
+        "bytes": 81290571,
+        "sha256": "9af42b4727e11073602df17191f56b97a607ba0b63dd5bb2c70467990a06dd83",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-395-ad9601a-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-398-5f31c48-mac.zip",
         "sizeMb": 128,
-        "bytes": 134067711,
-        "sha256": "e230adbcbf049ddb02b8c74120c36583acdbbe5c799636e5be1d01d22d5e2a89"
+        "bytes": 134085675,
+        "sha256": "4f2937951c3be692444751dab3d523cf0e89b0a01c3b78628630f41ccc75405e"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
