@@ -33,28 +33,28 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-400-7139a8c.apk",
-      "version": "0.1.400",
-      "code": 400,
-      "sha": "7139a8c",
-      "title": "feat(game): BODY 2 in SETTINGS stands every hero in the woman's body, in the same costume (#412)",
-      "date": "2026-12-12T22:46:29Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-402-f738091.apk",
+      "version": "0.1.402",
+      "code": 402,
+      "sha": "f738091",
+      "title": "feat(game): the five sets that had none get marks and inks, Cliff's picks, and their chips print in them (#414)",
+      "date": "2026-12-12T23:14:10Z",
       "sizeMb": 105,
-      "bytes": 109748600,
-      "sha256": "55f73ca147dd303f2c8431cda35921e4429c876cf72bec001fb35c0c3e8bab36",
+      "bytes": 109770179,
+      "sha256": "98d850ec6cbbf7c4f906e46e82ad0eecbcdf2eb55725649d25cb132491626213",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-400-7139a8c-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-402-f738091-windows.zip",
         "sizeMb": 79,
-        "bytes": 82741215,
-        "sha256": "576e2973360485b1317c42b0115b0577871b282c62ec7b8e99840b9d5c46ca41",
+        "bytes": 82760245,
+        "sha256": "2b1517dd2457d1f7c442f95e36c65bee53604ddff5b003c6946e47cc8028b366",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-400-7139a8c-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-402-f738091-mac.zip",
         "sizeMb": 129,
-        "bytes": 135544179,
-        "sha256": "a772ee44492cf9e76c54a3706dfdf155e42499e64fc281fd3482864581be1583"
+        "bytes": 135564821,
+        "sha256": "2c5dde65a19ec26805635a75d710b49190efbd150e7294d403f3e62d4d0503d5"
       },
       "licenses": {
         "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
