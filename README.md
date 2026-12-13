@@ -1,14 +1,19 @@
 # Mjolnir & Muninn Studios builds
 
-Downloadable builds of games from Mjolnir & Muninn Studios, the creative studio of Blauer Hund Holdings, LLC.
+Downloadable builds of games from Mjolnir & Muninn Studios, the creative studio of Blauer Hund Holdings, LLC. These are early, in development builds. Expect rough edges.
 
-Builds live under [Releases](https://github.com/Kelevrust/MnM/releases). The studio page links them: https://www.blauerhundholdings.com/studio
+## Download Hephaestus
 
-These are early, in development builds. Expect rough edges.
+A superhero roguelite deckbuilder, for Android, Windows and Mac.
 
-## Games
+| Build | What it is | Get it |
+| --- | --- | --- |
+| **Test** | The newest work, updated often. Playtesters, start here. | [Latest test build](https://github.com/Kelevrust/MnM/releases/tag/hephaestus-test) |
+| **Main** | The release build: older, steadier. | [Latest main build](https://github.com/Kelevrust/MnM/releases/latest) |
 
-- **Hephaestus**, a superhero roguelite deckbuilder: [the latest test build](https://github.com/Kelevrust/MnM/releases/tag/hephaestus-test) for Android, Windows and Mac. Main builds come as releases of their own, tagged `hephaestus-main-v<version>`.
+Open the build's page and pick your file under **Assets** at the bottom: the `.apk` for Android, `-windows.zip` for a PC, `-mac.zip` for a Mac. Each page says how to install it. The two install side by side on Android, as "Hephaestus" and "Hephaestus Test".
+
+GitHub's sidebar shows only the Main build as "Latest", because the test build is marked pre-release. Every build is under [Releases](https://github.com/Kelevrust/MnM/releases). The studio page links them too: https://www.blauerhundholdings.com/studio
 
 ## How a game publishes here
 
