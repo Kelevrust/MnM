@@ -9,14 +9,14 @@ Every build is under [Releases](https://github.com/Kelevrust/MnM/releases). GitH
 
 A superhero roguelite deckbuilder, for Android, Windows and Mac.
 
-### Test build v0.1.405, 2026-12-13
+### Test build v0.1.419, 2026-12-13
 
 The newest work, replaced with every test build. Playtesters, start here.
 
-- **Android:** [hephaestus-test-405-5b12dd1.apk](https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-405-5b12dd1.apk) (105 MB). It installs as "Hephaestus Test", beside the Main app.
-- **Windows PC (x64):** [hephaestus-test-405-5b12dd1-windows.zip](https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-405-5b12dd1-windows.zip) (79 MB).
-- **Mac (Apple silicon or Intel):** [hephaestus-test-405-5b12dd1-mac.zip](https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-405-5b12dd1-mac.zip) (130 MB).
-- [Its release page](https://github.com/Kelevrust/MnM/releases/tag/hephaestus-test): what's in it, and its licenses.
+- **Android:** [hephaestus-test-419-bf2d263.apk](https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.419/hephaestus-test-419-bf2d263.apk) (105 MB). It installs as "Hephaestus Test", beside the Main app.
+- **Windows PC (x64):** [hephaestus-test-419-bf2d263-windows.zip](https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.419/hephaestus-test-419-bf2d263-windows.zip) (79 MB).
+- **Mac (Apple silicon or Intel):** [hephaestus-test-419-bf2d263-mac.zip](https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.419/hephaestus-test-419-bf2d263-mac.zip) (130 MB).
+- [Its release page](https://github.com/Kelevrust/MnM/releases/tag/hephaestus-test-v0.1.419): what's in it, and its licenses.
 
 ### Main build v0.1.46, 2026-12-13
 
