@@ -33,31 +33,31 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-405-5b12dd1.apk",
-      "version": "0.1.405",
-      "code": 405,
-      "sha": "5b12dd1",
-      "title": "feat(game): the fight stands in a street at dusk sideways, in E's manner, and an intent's words stand on paper slips over it (#418)",
-      "date": "2026-12-13T02:10:44Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.419/hephaestus-test-419-bf2d263.apk",
+      "version": "0.1.419",
+      "code": 419,
+      "sha": "bf2d263",
+      "title": "docs(design): enemies left to right with Burn and Poison first, Rads' tick kept, Rads as a percent by stacks open with the bots' numbers, a Plaguebringer parked (#429)",
+      "date": "2026-12-13T20:24:31Z",
       "sizeMb": 105,
-      "bytes": 110245530,
-      "sha256": "8298951fc966456df960ef46b4b97dfce6aeeb1855af5d9b6694a94a657f6288",
+      "bytes": 110290586,
+      "sha256": "ff87166bc6d99990c8321b8aa47d4b2f23bc23af428722b190bb58bfa1ca74d8",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-405-5b12dd1-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.419/hephaestus-test-419-bf2d263-windows.zip",
         "sizeMb": 79,
-        "bytes": 83231329,
-        "sha256": "cec96fa9f91d14c0a2e206be9dca018adba446a1d3deaf8348fa7d373316e910",
+        "bytes": 83281935,
+        "sha256": "3e939831434a4cbcb9a5de28a97ad29a3c3434a7be81d2b75ddf0072ae34582b",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/hephaestus-test-405-5b12dd1-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.419/hephaestus-test-419-bf2d263-mac.zip",
         "sizeMb": 130,
-        "bytes": 136039093,
-        "sha256": "183de0f34e69de6b87f338d36c9757dcbf017acb70f1dbacf0e11356ae9be654"
+        "bytes": 136134660,
+        "sha256": "4bbab3942633b4486e15cdfdeb2d43c1e25559118c4332f16bec8f630353ddbb"
       },
       "licenses": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test/LICENSES.txt",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.419/LICENSES.txt",
         "bytes": 322314,
         "sha256": "a248fe5e55d2dd2b9989ba5ff1b7d7066b92d56c6f568021d84f6df0111e7419"
       }
