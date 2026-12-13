@@ -2,33 +2,33 @@
   "builds": [
     {
       "channel": "main",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.45/hephaestus-main-45-f247eb5.apk",
-      "version": "0.1.45",
-      "code": 45,
-      "sha": "f247eb5",
-      "title": "release: the second playtest build: runs on a map, augments, events, shops and gadgets, upright on a phone, and a fight with sound and motion (#227)",
-      "date": "2026-12-04T18:22:40Z",
-      "sizeMb": 99,
-      "bytes": 104161839,
-      "sha256": "e102085bf38935a3ab782d29359f04e230c98211647820efe1921f092a8ed8d7",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.46/hephaestus-main-46-f42488e.apk",
+      "version": "0.1.46",
+      "code": 46,
+      "sha": "f42488e",
+      "title": "release: the third playtest build: nine more powersets, card upgrades, a fight in 3D on a street, a drawn map, and updates from MnM (#421)",
+      "date": "2026-12-13T17:46:32Z",
+      "sizeMb": 105,
+      "bytes": 110253722,
+      "sha256": "eb77f632791dbe0f8d806be1e7aa6c632b6ab17c9e5c5d57aec8777431dca267",
       "package": "com.kelevrust.hephaestus",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.45/hephaestus-main-45-f247eb5-windows.zip",
-        "sizeMb": 74,
-        "bytes": 77295252,
-        "sha256": "dd3fa8e765383a2f86a0fe3ddc737c9e0ca7eaaa35b3d0d0004dcc5b3c8cf688",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.46/hephaestus-main-46-f42488e-windows.zip",
+        "sizeMb": 79,
+        "bytes": 83242846,
+        "sha256": "d6a35f086e2cd7781629b22ad1cda725f4417120aa83665f18bd12f8dc1e92aa",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.45/hephaestus-main-45-f247eb5-mac.zip",
-        "sizeMb": 123,
-        "bytes": 129488296,
-        "sha256": "f5628ae039803f1738bc37fb7feab744ebd387bc48a74a01de28be4292b888e3"
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.46/hephaestus-main-46-f42488e-mac.zip",
+        "sizeMb": 130,
+        "bytes": 136055293,
+        "sha256": "53693319ba53f39f57b36049cab33246aef87522ec1fb554ab19c9af0e7bc898"
       },
       "licenses": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.45/LICENSES.txt",
-        "bytes": 320861,
-        "sha256": "949c601890e6d2c660a5be841b1a75d840a2fb29b09a12c35f1b707514b3c8df"
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-main-v0.1.46/LICENSES.txt",
+        "bytes": 322314,
+        "sha256": "a248fe5e55d2dd2b9989ba5ff1b7d7066b92d56c6f568021d84f6df0111e7419"
       }
     },
     {
