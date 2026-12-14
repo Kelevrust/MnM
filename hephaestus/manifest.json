@@ -33,31 +33,31 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.422/hephaestus-test-422-00b0a15.apk",
-      "version": "0.1.422",
-      "code": 422,
-      "sha": "00b0a15",
-      "title": "feat(core): Rads weaken an enemy in three steps of 5% a Rad and halve at the end of its turn (D-233) (#431)",
-      "date": "2026-12-14T00:24:46Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.424/hephaestus-test-424-de37ae6.apk",
+      "version": "0.1.424",
+      "code": 424,
+      "sha": "de37ae6",
+      "title": "feat(game): the enemies' turn one enemy at a time, each move named over its enemy, a second a beat with a breath between (#433)",
+      "date": "2026-12-14T01:23:47Z",
       "sizeMb": 107,
-      "bytes": 112216429,
-      "sha256": "c061ea5cd0ac24b3d8b0120e9ac3726837e4a1982b355e273ae1b0cabe0677a9",
+      "bytes": 112228717,
+      "sha256": "898968332f6d675105a78d5d11c8e28e02645d445613f5f95ad59d4be80b7a20",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.422/hephaestus-test-422-00b0a15-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.424/hephaestus-test-424-de37ae6-windows.zip",
         "sizeMb": 81,
-        "bytes": 85198767,
-        "sha256": "cb1514615537f0ffdc462e0b2404a7569ac972394dc7e263f86dbbd274827cbd",
+        "bytes": 85209966,
+        "sha256": "6739002921da043ffcd4520b15b7836f0b90713f5c858d8f8d5bcb7f21b38904",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.422/hephaestus-test-422-00b0a15-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.424/hephaestus-test-424-de37ae6-mac.zip",
         "sizeMb": 132,
-        "bytes": 138056714,
-        "sha256": "33d5c1856011e22108ab2891eb9b6d462132635fc22f496e9dd6b02f3ea976ed"
+        "bytes": 138076443,
+        "sha256": "6bd4c5272b3afee53a6e5840fcf8e9e4ce9f90420fb8b8b9234a293b13f5a84c"
       },
       "licenses": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.422/LICENSES.txt",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.424/LICENSES.txt",
         "bytes": 322314,
         "sha256": "a248fe5e55d2dd2b9989ba5ff1b7d7066b92d56c6f568021d84f6df0111e7419"
       }
