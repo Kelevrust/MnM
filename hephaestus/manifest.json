@@ -33,31 +33,31 @@
     },
     {
       "channel": "test",
-      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.434/hephaestus-test-434-1e00118.apk",
-      "version": "0.1.434",
-      "code": 434,
-      "sha": "1e00118",
-      "title": "feat(game): Explosive, Dual Form and Telepath get their marks and inks, Cliff's picks, and the PRIMED chip prints in Explosive's ember (#443)",
-      "date": "2026-12-15T01:44:50Z",
+      "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.436/hephaestus-test-436-b411698.apk",
+      "version": "0.1.436",
+      "code": 436,
+      "sha": "b411698",
+      "title": "feat(core): Probability's starter, four augments, two gadgets and fourteen fusions, of wave 24, and the dice before your turn-start effects (D-235) (#446)",
+      "date": "2026-12-15T05:38:53Z",
       "sizeMb": 107,
-      "bytes": 112262136,
-      "sha256": "adcdbf72738048043b6f75b71a3064f281780f472ca39f4156fd567f9cb222f5",
+      "bytes": 112282616,
+      "sha256": "6146a1165a6ef2e00f531180d6ba147140033d93eb2e91e3f66fa08a911bdfdc",
       "package": "com.kelevrust.hephaestus.test",
       "windows": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.434/hephaestus-test-434-1e00118-windows.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.436/hephaestus-test-436-b411698-windows.zip",
         "sizeMb": 81,
-        "bytes": 85242061,
-        "sha256": "d13726acdfb7120703ffd820e2e7ed284853fc7de62183e049db5391dc08aa38",
+        "bytes": 85260149,
+        "sha256": "b42a32cb16382ff4ea7bd33a4170076201e777e6eb74f133fd220e4d3b362cea",
         "updater": 1
       },
       "mac": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.434/hephaestus-test-434-1e00118-mac.zip",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.436/hephaestus-test-436-b411698-mac.zip",
         "sizeMb": 132,
-        "bytes": 138127292,
-        "sha256": "82ff187662220833d0f215dcc6bccf6b4c1676d1daf811a9b410bfa1de256cb8"
+        "bytes": 138167127,
+        "sha256": "cc5e4f7eaa3476a44f3feb8087d91e10cf8b5676fd7fb06a88b6697d157bddf4"
       },
       "licenses": {
-        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.434/LICENSES.txt",
+        "file": "https://github.com/Kelevrust/MnM/releases/download/hephaestus-test-v0.1.436/LICENSES.txt",
         "bytes": 322314,
         "sha256": "a248fe5e55d2dd2b9989ba5ff1b7d7066b92d56c6f568021d84f6df0111e7419"
       }
